@@ -8,7 +8,7 @@ import projects_v13
 import fichas
 import brand
 
-SITE_URL = os.environ.get("SITE_URL", "https://rbc-realestate.vercel.app")
+SITE_URL = os.environ.get("SITE_URL", "https://www.balderascarrillo.com")
 OUT = os.path.join(os.path.dirname(__file__), "..")
 WA = "https://wa.me/524611012474"
 TODAY = datetime.date.today().isoformat()
@@ -299,7 +299,7 @@ ORG = {"@context":"https://schema.org","@type":["ProfessionalService","Organizat
   "sameAs":["https://www.instagram.com/arqrobertobalderas","https://www.espaciosyformas.com.mx/","https://penasarriba.vercel.app/"],
   "areaServed":[{"@type":"City","name":"San Miguel de Allende"},{"@type":"AdministrativeArea","name":"Bajío"},{"@type":"Country","name":"Mexico"}],
   "founder":{"@type":"Person","name":"Roberto Balderas Carrillo","jobTitle":"Architect"},
-  "address":{"@type":"PostalAddress","addressLocality":"San Miguel de Allende","addressRegion":"Guanajuato","addressCountry":"MX"}}
+  "address":{"@type":"PostalAddress","streetAddress":"Camino a Peñas Arriba, Colonia Alcocer","addressLocality":"San Miguel de Allende","addressRegion":"Guanajuato","postalCode":"37890","addressCountry":"MX"}}
 
 if __name__ == "__main__":
     import pages_v15, devpages, legal
