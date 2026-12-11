@@ -196,7 +196,7 @@ add(slug="casa-travertino", page=True, city="qro", kind="sale", name="Casa Trave
     program=[("Ground level","Garage for 3 cars · staff room with bath and service patio · kitchen with breakfast area · fourth en-suite bedroom (also gym / study) · living-bar and dining in double height · covered terrace · sun deck and pool · outdoor half-bath · guest half-bath · storage"),("Upper level","Three bedrooms with baths · family TV room · lobby for reading or linen")],
     location="El Campanario Residencial & Golf, Querétaro — the last lot of its private street.",
     plans=["img/ph-travertino-plan-pb.jpg","img/ph-travertino-plan-pa.jpg"],
-    img="img/ph-travertino-r01.jpg", gallery=["img/ph-travertino-r02.jpg","img/ph-travertino-r03.jpg"])
+    img="img/ph-travertino-r01.jpg", gallery=["img/ph-travertino-r02.jpg","img/ph-travertino-r05.jpg","img/ph-travertino-r04.jpg","img/ph-travertino-r03.jpg"])
 
 # ───────── CELAYA ─────────
 add(slug="magno-apartment", page=False, city="celaya", kind="sale", name="Magno Towers · Apartments", where="Celaya · Guanajuato",
