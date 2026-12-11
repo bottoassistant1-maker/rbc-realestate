@@ -280,7 +280,7 @@ def _pdf_html(l, site_url, brand_html, BRAND_CSS):
         gal = []
     for i in range(0, len(gal), 8):
         chunk = gal[i:i+8]
-        gal_pgs += f'<section class="pg"><div class="eyebrow">Gallery {i//8+1}</div><div class="gal">' + "".join(f'<figure><img src="{p}"></figure>' for p in chunk) + f'</div>{foot}</section>'
+        gal_pgs += f'<section class="pg"><div class="eyebrow">Gallery {i//8+1}</div><div class="gal{" one" if len(chunk) <= 2 else ""}">' + "".join(f'<figure><img src="{p}"></figure>' for p in chunk) + f'</div>{foot}</section>'
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{l['name']} — RBC technical sheet</title>
 <style>
 {font_faces()}
@@ -327,7 +327,7 @@ ul{{list-style:none;}} li{{padding:3px 0 3px 14px;border-bottom:1px solid #E6E0D
 .plans{{display:grid;grid-template-columns:repeat({min(len(l.get("plans",[])) or 1,2)},1fr);gap:5mm;}} .plans img{{width:100%;height:232mm;object-fit:contain;background:#fff;border:1px solid #E6E0D3;}}
 .plancap{{display:grid;grid-template-columns:1fr 1fr;gap:5mm;font-size:7.5pt;letter-spacing:.2em;text-transform:uppercase;color:#5A6070;margin:-4mm 0 2mm;}}
 .gal{{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:3mm;}}
-.plans.compact img{{height:163mm;}} .plans.compact.small img{{height:96mm;}} .gal.compact{{margin-top:6mm;}} .gal figure{{aspect-ratio:3/2;background:#fff;overflow:hidden;}} .gal figure img{{width:100%;height:100%;object-fit:cover;display:block;}}
+.gal.one{{grid-template-columns:1fr;gap:6mm;}} .plans.compact img{{height:163mm;}} .plans.compact.small img{{height:96mm;}} .gal.compact{{margin-top:6mm;}} .gal figure{{aspect-ratio:3/2;background:#fff;overflow:hidden;}} .gal figure img{{width:100%;height:100%;object-fit:cover;display:block;}}
 </style></head><body>
 <section class="pg cover">
   <div class="hero"><img src="{ph[0]}"></div>

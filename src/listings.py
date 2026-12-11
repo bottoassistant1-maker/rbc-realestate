@@ -164,6 +164,21 @@ add(slug="casa-ether", page=True, city="jalpa", kind="sale", name="Casa Ether", 
     img="img/ph-casa-ether-00.jpg", gallery=['img/ph-casa-ether-01.jpg', 'img/ph-casa-ether-02.jpg', 'img/ph-casa-ether-03.jpg', 'img/ph-casa-ether-04.jpg', 'img/ph-casa-ether-05.jpg', 'img/ph-casa-ether-06.jpg', 'img/ph-casa-ether-07.jpg', 'img/ph-casa-ether-08.jpg', 'img/ph-casa-ether-09.jpg', 'img/ph-casa-ether-10.jpg', 'img/ph-casa-ether-11.jpg', 'img/ph-casa-ether-12.jpg', 'img/ph-casa-ether-13.jpg', 'img/ph-casa-ether-14.jpg', 'img/ph-casa-ether-15.jpg'], plans=['img/ph-casa-ether-plan-pb.jpg','img/ph-casa-ether-plan-m1.jpg','img/ph-casa-ether-plan-site.jpg'])
 
 # ───────── CASA PUERTA AZUL (Los Huizaches · built by Espacios y Formas) ─────────
+add(slug="casa-lagunita", page=True, city="sma", kind="sale", name="Casa Lagunita", where="Lagunita Residencial Campestre · San Miguel de Allende",
+    auth="Designed and built by Espacios y Formas",
+    status="Newly built · 2026", price_mxn=None, price_note="Price on request",
+    specs=[("622","m² built · 6,693 sq ft"),("2,400","m² lot · 25,833 sq ft"),("4","bedrooms"),("4","baths"),("3","cars"),("Pool","& sun deck")],
+    blurb="Single-level stone house on a 2,400 m² lot (40 × 60 m) in Lagunita Residencial Campestre: a living, dining and bar room in a height and a half, a kitchen with island, a family room, four bedrooms with baths, a terrace, a pool with sun deck and parking for three cars. Designed and built by Espacios y Formas in 2026.",
+    intro="Casa Lagunita is a residential house in Lagunita Residencial Campestre, San Miguel de Allende, on a 2,400.01 m² lot — 40 m of frontage by 60 m deep. It has 621.77 m² of construction: a kitchen with island, a family room, a living, dining and bar room in a height and a half, a master bedroom with walk-in closet and bath, three double bedrooms with baths, a terrace, a pool with sun deck, parking for three vehicles and service areas. Designed and built by Espacios y Formas in 2026.",
+    arch="Single-level house in stone, steel and glass with deep overhangs; the social rooms — living, dining and bar — rise a height and a half and open onto the terrace, the garden and the pool.",
+    site="Lagunita Residencial Campestre, San Miguel de Allende: a 2,400.01 m² lot, 40 m wide by 60 m deep.",
+    materials="Stone walls, steel and wood overhangs, steel-framed glazing.",
+    condition="Newly built, 2026.",
+    highlights=["621.77 m² (6,693 sq ft) built on a 2,400.01 m² (25,833 sq ft) lot — 40 m × 60 m","Living, dining and bar room in a height and a half","Kitchen with island · family room","Master bedroom with walk-in closet and bath","Three double bedrooms with baths","Terrace · pool with sun deck","Parking for 3 vehicles · service areas","Designed and built by Espacios y Formas · 2026"],
+    program=[("Single level","Kitchen with island · family room · living, dining and bar in a height and a half · master bedroom with walk-in closet and bath · three double bedrooms with baths · terrace · pool with sun deck · parking for 3 vehicles · service areas")],
+    location="Lagunita Residencial Campestre, San Miguel de Allende, Guanajuato.",
+    img="img/ph-lagunita-r01.jpg", gallery=["img/ph-lagunita-r02.jpg","img/ph-lagunita-r03.jpg"])
+
 add(slug="casa-puerta-azul", page=True, city="sma", kind="sale", name="Casa Puerta Azul", where="Los Huizaches · San Miguel de Allende",
     auth="Designed and built by Espacios y Formas",
     status="Built · large garden", price_mxn=10_995_000,

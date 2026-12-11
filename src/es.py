@@ -645,3 +645,32 @@ T.update({
  "Newly built on the last lot of its private street: double-height living and bar, pool and sun deck, four en-suite bedrooms plus staff quarters. Designed and built by RBC and Espacios y Formas; for sale.": "Recién construida en el último lote de su privada: sala y bar a doble altura, alberca y asoleadero, cuatro recámaras con baño más cuarto de servicio. Diseñada y construida por RBC y Espacios y Formas; en venta.",
 })
 T.update({"Built": "Construida"})
+
+# Casa Lagunita (10-dic-2026)
+T.update({
+"Casa Lagunita — For sale in San Miguel de Allende | RBC · Roberto Balderas Carrillo, Arquitecto": "Casa Lagunita — En venta en San Miguel de Allende | RBC · Roberto Balderas Carrillo, Arquitecto",
+"For sale · Lagunita Residencial Campestre · San Miguel de Allende": "En venta · Lagunita Residencial Campestre · San Miguel de Allende",
+"Newly built · 2026": "Recién construida · 2026", "Newly built, 2026.": "Recién construida, 2026.",
+"m² built · 6,693 sq ft": "m² construidos · 6,693 sq ft", "m² lot · 25,833 sq ft": "m² de lote · 25,833 sq ft",
+"in 2026.": "en 2026.", "Single level": "Una sola planta",
+"Single-level stone house on a 2,400 m² lot (40 × 60 m) in Lagunita Residencial Campestre: a living, dining and bar room in a height and a half, a kitchen with island, a family room, four bedrooms with baths, a terrace, a pool with sun deck and parking for three cars. Designed and built by Espacios y Formas in 2026.":
+ "Casa de una sola planta en piedra sobre un lote de 2,400 m² (40 × 60 m) en Lagunita Residencial Campestre: salón —comedor, sala y bar— a altura y media, cocina con isla, family, cuatro recámaras con baño, terraza, alberca con asoleadero y estacionamiento para tres autos. Diseñada y construida por Espacios y Formas en 2026.",
+"Casa Lagunita is a residential house in Lagunita Residencial Campestre, San Miguel de Allende, on a 2,400.01 m² lot — 40 m of frontage by 60 m deep. It has 621.77 m² of construction: a kitchen with island, a family room, a living, dining and bar room in a height and a half, a master bedroom with walk-in closet and bath, three double bedrooms with baths, a terrace, a pool with sun deck, parking for three vehicles and service areas. Designed and built by Espacios y Formas in 2026.":
+ "Casa Lagunita es una casa residencial en el fraccionamiento Lagunita Residencial Campestre, San Miguel de Allende, en un lote de 2,400.01 m² —40 m de frente por 60 m de fondo—. Cuenta con 621.77 m² de construcción: cocina con isla, family, salón (comedor, sala y bar) a altura y media, recámara principal con walk-in closet y baño, tres recámaras dobles con baño, terraza, alberca con asoleadero, estacionamiento para tres vehículos y áreas de servicio. Diseñada y construida por Espacios y Formas en 2026.",
+"Single-level house in stone, steel and glass with deep overhangs; the social rooms — living, dining and bar — rise a height and a half and open onto the terrace, the garden and the pool.":
+ "Casa de una sola planta en piedra, acero y cristal con grandes volados; el salón —sala, comedor y bar— sube a altura y media y se abre a la terraza, el jardín y la alberca.",
+"Lagunita Residencial Campestre, San Miguel de Allende: a 2,400.01 m² lot, 40 m wide by 60 m deep.": "Lagunita Residencial Campestre, San Miguel de Allende: lote de 2,400.01 m², 40 m de frente por 60 m de fondo.",
+"Stone walls, steel and wood overhangs, steel-framed glazing.": "Muros de piedra, volados de acero y madera, cancelería de acero.",
+"621.77 m² (6,693 sq ft) built on a 2,400.01 m² (25,833 sq ft) lot — 40 m × 60 m": "621.77 m² (6,693 sq ft) construidos en un lote de 2,400.01 m² (25,833 sq ft) — 40 m × 60 m",
+"Living, dining and bar room in a height and a half": "Salón —comedor, sala y bar— a altura y media",
+"Kitchen with island · family room": "Cocina con isla · family",
+"Master bedroom with walk-in closet and bath": "Recámara principal con walk-in closet y baño",
+"Three double bedrooms with baths": "Tres recámaras dobles con baño",
+"Terrace · pool with sun deck": "Terraza · alberca con asoleadero",
+"Parking for 3 vehicles · service areas": "Estacionamiento para 3 vehículos · áreas de servicio",
+"Designed and built by Espacios y Formas · 2026": "Diseñada y construida por Espacios y Formas · 2026",
+"Kitchen with island · family room · living, dining and bar in a height and a half · master bedroom with walk-in closet and bath · three double bedrooms with baths · terrace · pool with sun deck · parking for 3 vehicles · service areas":
+ "Cocina con isla · family · salón (comedor, sala y bar) a altura y media · recámara principal con walk-in closet y baño · tres recámaras dobles con baño · terraza · alberca con asoleadero · estacionamiento para 3 vehículos · áreas de servicio",
+"Lagunita Residencial Campestre, San Miguel de Allende, Guanajuato.": "Lagunita Residencial Campestre, San Miguel de Allende, Guanajuato.",
+"Lagunita Residencial Campestre · San Miguel de Allende": "Lagunita Residencial Campestre · San Miguel de Allende",
+})

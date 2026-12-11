@@ -23,7 +23,7 @@ REEL_SIZES = ["big", "", "", "tall", "", "", "wide", "", "", "", ""]
 # big = 2x2 · hero = 3x2 · tall = 1x2 · wide = 2x1 · band = 3x1 · "" = 1x1
 LAYOUT = [
   ("casa-jalpa", "xw"), ("casa-horizonte", "t23"),
-  ("casa-travertino", "xl"), ("casa-jalpa-3", ""), ("casa-jalpa-2", ""),
+  ("casa-travertino", "xl"), ("casa-lagunita", "xl"), ("casa-jalpa-3", ""), ("casa-jalpa-2", ""),
   ("depa-jc", "xl"), ("casa-de-campo-sma", ""), ("casa-ventanas", ""),
   ("casa-ether", "big"), ("plaza-qro", "wide"), ("casa-valle", "wide"),
   ("bar-bachus", "big"), ("hotel-casa-x", "big"),
@@ -36,7 +36,7 @@ LAYOUT = [
 ]
 # v22b: one grid (Roberto's arrangement) + category FILTER buttons (Roberto, 18-sep-2026)
 CATS = {
-  "homes": {"casa-ether","casa-jalpa","casa-pena","casa-jalpa-2","casa-jalpa-3","casa-valle","casa-horizonte","depa-jc","casa-de-campo-sma","condesa","casa-travertino","casa-ventanas","casa-artista","casa-velia"},
+  "homes": {"casa-ether","casa-jalpa","casa-pena","casa-jalpa-2","casa-jalpa-3","casa-valle","casa-horizonte","depa-jc","casa-de-campo-sma","condesa","casa-travertino","casa-lagunita","casa-ventanas","casa-artista","casa-velia"},
   "business": {"hotel-casa-x","amecsa","daily-veggies","casa-cuadrante","bar-bachus","tuluminati","restaurantes-sma","chevrolet","wellness-merida","plaza-qro","origen","saiko","casa-cien"},
 }
 def cat_of(slug):
@@ -182,6 +182,7 @@ SITES = [
   ("Casa Ether", "Piedras Azules · San Miguel de Allende", "Built by RBC", _ob("casa-ether", 17)),
   ("Casa Travertino", "Club de Golf El Campanario · Querétaro", "Built by RBC", _ob("casa-travertino", 9)),
   ("Casa Ventanas", "San Miguel de Allende", "Built by RBC", _ob("casa-ventanas", 10)),
+  ("Casa Lagunita", "Lagunita Residencial Campestre · San Miguel de Allende", "Designed and built by Espacios y Formas · 2026", ["img/ph-lagunita-r01.jpg","img/ph-lagunita-r02.jpg","img/ph-lagunita-r03.jpg"]),
   ("Quinta Elo", "Los Huizaches · San Miguel de Allende", "Built by RBC", _ob("quinta-elo", 9)),
   ("La Nueva Escondida", "San Miguel de Allende", "Espacios y Formas · completed", ['img/ph-nesc-08.jpg', 'img/ph-nesc-01.jpg', 'img/ph-nesc-03.jpg', 'img/ph-nesc-13.jpg', 'img/ph-nesc-15.jpg', 'img/ph-nesc-21.jpg'] + _ob("nueva-escondida", 7)),
 ]

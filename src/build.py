@@ -318,7 +318,7 @@ if __name__ == "__main__":
         es_build.build_es(OUT, SITE_URL, slugs)
     except ImportError as e:
         print("ES build skipped:", e)
-    urls += [(f"{SITE_URL}/es/{s}.html", "0.7") for s in slugs if s in ("index","architecture","real-estate","construction","contact","penas-arriba","magno","casa-horizonte","casa-cima","casa-ether","casa-travertino","casa-musa","panoramic-suite")]
+    urls += [(f"{SITE_URL}/es/{s}.html", "0.7") for s in slugs if s in ("index","architecture","real-estate","construction","contact","penas-arriba","magno","casa-horizonte","casa-cima","casa-ether","casa-travertino","casa-lagunita","casa-zafiro","casa-puerta-azul","casa-musa","panoramic-suite")]
     # sitemap + robots
     sm = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, pr in urls:

@@ -48,6 +48,8 @@ def build_es(OUT, SITE_URL, pages):
         src = os.path.join(OUT, f"{slug}.html")
         if not os.path.exists(src): continue
         html = open(src, encoding="utf-8").read()
+        # undo the EyF wordmark so split sentences translate as one string; re-applied at the end
+        html = re.sub(r'<(a|span) class="brand brand-eyf"[^>]*><img[^>]*alt="Espacios y Formas"[^>]*/?></\1>', "Espacios y Formas", html)
         # JS literals inside scripts / JSON
         for a, b in JS_LITERALS: html = html.replace(a, b)
         for var in ("FICHAS", "PROJ"):
@@ -96,6 +98,9 @@ def build_es(OUT, SITE_URL, pages):
             if a.has_attr("data-lang"): del a["data-lang"]
         # form / mailto lang hint: nothing else
         out = str(s)
+        try:
+            import brand; out = brand.eyfify(out, prefix="../")
+        except ImportError: pass
         open(os.path.join(OUT, "es", f"{slug}.html"), "w", encoding="utf-8").write(out)
 
 def patch_en(OUT, SITE_URL, pages):
